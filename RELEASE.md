@@ -20,9 +20,11 @@
    Release 是构建完才创建的，所以不会出现「发布页有了、文件还没齐」的窗口。
 
    某个平台排不上 runner、被 GitHub 直接取消时（任务注释里写着 `not acquired by Runner`），在那次运行页面点
-   **Re-run failed jobs**，已经成功的平台不会重跑。最容易出这种事的是 arm64 托管 runner（v1.0.0 那次连续 6 次、
-   约两小时后才排上），所以 **Apple 芯片版是在 Intel runner 上交叉编译的**——构建矩阵里只差一个 `--target`，
-   不再等 arm64 runner。代价是 CI 里运行不了这份产物，工作流改为按文件本身核对它的架构。
+   **Re-run failed jobs**，已经成功的平台不会重跑。最难排的是 arm64 托管 runner（v1.0.0 那次连续 6 次、
+   约两小时后才排上），所以 **Apple 芯片版是在 Intel runner 上交叉编译的**——和 Intel 版只差一个 `--target`，
+   不再依赖 arm64 runner。Intel 的 macOS runner 在高峰时段同样会排队（见过等 10 分钟的，也见过 15 分钟没排上
+   被取消的），所以这只少踩一种坑，不是万无一失；手动空跑别和 CI 的 macOS 检查撞在一起。
+   代价是 CI 里运行不了这份产物，工作流改为按文件本身核对它的架构。
 
 发布说明自动生成：固定的下载说明（`.github/release-notes.md`）加上两个标签之间的提交记录，
 按 `feat` / `fix` / 其它分组。所以要保持 `feat(scope): …`、`fix(scope): …` 这样的提交标题。
