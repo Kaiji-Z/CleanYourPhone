@@ -1,0 +1,76 @@
+name: CI
+
+# 每次推送和每个 PR：三个系统上各跑一遍验证协议（fmt、clippy、测试），
+# 外加一次规则库校验。和 VERIFICATION.md 里写的是同一组命令。
+on:
+  push:
+    branches: [main]
+    paths-ignore: &docs-only
+      - '**.md'
+      - 'docs/**'
+      - 'LICENSE'
+      - '.gitignore'
+      - '.github/ISSUE_TEMPLATE/**'
+      - '.github/PULL_REQUEST_TEMPLATE/**'
+      - '.github/pull_request_template.md'
+      - '.github/release.yml'
+      - '.github/release-notes.md'
+  pull_request:
+    paths-ignore: *docs-only
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  check:
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: Windows
+            os: windows-2022
+          # macOS 的检查用 Intel runner：arm64 托管 runner 容量紧张，排不上会被 GitHub 直接取消任务。
+          # 发版工作流两个架构都会构建
+          - name: macOS
+            os: macos-15-intel
+          - name: Linux
+            os: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
+      - uses: Swatinem/rust-cache@v2
+      - name: Format
+        run: cargo fmt --all --check
+      - name: Clippy
+        # 各平台各自的 cfg 代码只在各自平台上 lint 得到，所以三个系统都跑
+        run: cargo clippy --workspace --all-targets --all-features --locked -- -D warnings
+      - name: Test
+        run: cargo test --workspace --all-features --locked
+
+  data:
+    name: Rule data
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Validate rule data
+        run: cargo run -p cyp-tools -- validate data/

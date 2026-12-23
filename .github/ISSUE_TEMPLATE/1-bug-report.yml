@@ -1,0 +1,83 @@
+name: 问题反馈
+description: 擦机本身出了问题：连不上手机、某一步报错、界面显示不对
+title: "问题："
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。擦机在不同品牌、不同系统版本的手机上表现差别很大，标了「必填」的几项请尽量填全。
+
+        涉及清理或加固的问题：软件在改动手机之前会自动保存一份快照和报告，请先留着。
+  - type: input
+    id: version
+    attributes:
+      label: 擦机版本
+      description: 在「关于」页可以看到
+      placeholder: v1.3.1
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: 电脑系统
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: 手机品牌、型号和系统版本
+      description: 例如：小米 14，HyperOS 2.0 / Android 14
+    validations:
+      required: true
+  - type: dropdown
+    id: step
+    attributes:
+      label: 出问题的步骤
+      options:
+        - 连接手机
+        - 体检
+        - 确认清理
+        - 加固
+        - 完成 / 报告
+        - 其它（设置、关于、高级模式……）
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: 发生了什么
+      description: 走到哪一步、点了什么、看到了什么。能复现的话请写下步骤。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你期望的结果
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 截图和日志
+      description: 截图可以直接拖进来。日志在「关于」页点「打开日志目录」，把出问题那段时间的内容贴在下面；里面有不想公开的信息可以先打码。
+      value: |
+        <details><summary>日志</summary>
+
+        ```
+        （把这一行换成日志内容）
+        ```
+
+        </details>
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: 确认
+      options:
+        - label: 我搜索过，没有相同的 issue。
+          required: true

@@ -1,0 +1,113 @@
+
+
+- 1-
+
+附件
+ 涉诈情况突出的 APP 名单
+
+（2026年第三批）
+
+序号 APP 名称 所属企业 包名
+
+1 SafeX 厦门莹动网星科技有限公司 com.tocia.faic.suyciayues
+
+2 MChat 一起看（海口）科技有限公司 cjiaop.vnapd.navodeqw
+
+3 辣椒聊 重庆郁沁嘉科技有限公司 lajochat.liaotin.com
+
+4 城信 深圳市铄翰科技有限公司 com.majiaqishi.xiaoqiqiu
+
+5 BubbleX 深圳市博翼信息软件有限公司 ——
+
+6 牛直达 武汉福源广科技有限公司 com.whfykeji.niuzhida
+
+7 万里印 海南时旭科技有限公司 com.wanliyin.app
+
+8 晨语 嘉兴脉信科技有限公司 com.biyanpaidui.party
+
+9 素履以往 青岛润壹青科技有限责任公司 com.sulvyiwang.habit
+
+10 字符工匠 沈阳羽竹科技有限公司 com.zifu.text.processor
+
+11 尺素寸心 青岛润壹青科技有限责任公司 com.chisuletter.write
+
+12 云易联 武汉市奈麦琦科技有限公司 com.chat.yunyilian
+
+13 风栖物语 海口朗誉恒辰商贸有限公司 com.winddwellingtales.pront
+
+14 长聊 广州宇罡网络安全技术
+有限公司 com.best_collection.best_colle
+ction_im_mobile
+
+15 净心时刻 广州一凡迪软件科技有限公司 com.jingxinshkiaz.app
+
+16 火鱼 成都焰生科技有限公司 net.yanshengkeji.huoyu
+
+17 欲言 成都峰峻志祥科技有限公司 com.fengjunzhixiang.app.yy
+
+18 知了汇 济南语径软件开发有限公司 com.zhiliaohui.im
+
+- 2-
+
+19 语达 广西沽芸沅科技有限公司 ——
+
+20 云八赚 国富（郑州）网络科技集团
+有限公司 com.qihoo.magic.dAb1t2cldn
+L1lnLt92Yk_101
+
+21 企业密聊 南宁序澈网络科技有限公司 com.qiyemiliao.app
+
+22 康益荟 海南荣尚技术有限公司 ——
+
+23 语乐乐 深圳市圣昊科技有限公司 ——
+
+24 轻言 IM 镇雄满贯传媒有限公司 com.lightalk.im.app
+
+25 星核 陕西大桔小乐网络科技
+有限公司 com.djxl.xinghe
+
+26 拾语 江西拾语科技有限公司 com.sy.chat
+
+27 瞬息万联 四川瞬息万联科技有限公司 uni.UNI6F9A74E
+
+28 云奢展 武汉云奢展网络科技有限公司 com.yun.shezhan
+
+29 企聊汇 杭州肥猫小胖科技有限公司 com.fcat.qlhui
+
+30 友圃 重庆友圃信息科技有限公司 uni.UNI8C317FA.youpu
+
+31 艾米聊 浙江鑫信软件技术有限公司 com.xxws.xxwsim
+
+32 蓝莺 IM 北京美信拓扑科技有限公司 top.maxim.im
+
+33 连连控 上海控控科技有限公司 ry.asklink.mobile
+
+34 任小聊 杭州安信博源科技有限公司 com.anxinim.zenchat
+
+35 Melinked 成都星阵地科技有限公司 com.melink.android
+
+36 企音通 烟台启银科技有限公司 com.qiyin.app
+
+37 阳光聊 郑州英德格斯网络科技
+有限公司 com.index.ygl
+
+38 因界 广州因界科技有限公司 com.yinjie.app
+
+39 飞鸽远程控制 厦门松山排科技有限公司 com.sven.yunphonecontroller
+
+40 所言 哈尔滨秋寻互娱科技有限公司 com.qiuxunkj.suoyanchat
+
+41 随拨 江苏新播科技有限公司 com.xinbo.suibo
+
+- 3-
+
+42 我的圈子 重庆小舟智能技术有限公司 com.xiaozhouintel.vo
+
+43 Sweetalk 上海鹰飓网络科技有限公司 com.eliteall.sweetalk
+
+44 美缘婚恋 北京悦缘科技有限公司 com.meiyuan.yuan
+
+45 土豆密聊 成都九昊云天网络科技
+有限公司 com.tudou.im
+
+46 三条 北京佰陌科技有限公司 com.santiaotalk.im

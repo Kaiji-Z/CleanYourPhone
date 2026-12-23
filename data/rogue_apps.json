@@ -1,0 +1,1879 @@
+{
+  "schema": 1,
+  "updated": "2026-12-20",
+  "apps": [
+    {
+      "package": "cjiaop.vnapd.navodeqw",
+      "name": "MChat",
+      "developer": "一起看（海口）科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "MChat｜一起看（海口）科技有限公司｜包名：cjiaop.vnapd.navodeqw"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "MChat｜一起看（海口）科技有限公司｜包名：cjiaop.vnapd.navodeqw"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "MChat｜一起看（海口）科技有限公司｜包名：cjiaop.vnapd.navodeqw"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "此前已列入2026 年第三批《涉诈情况突出的APP名单》、2026 年第四批《涉诈情况突出的APP名单》。工业和信息化部已对该应用作出处置（已行政约谈）。"
+    },
+    {
+      "package": "com.melink.android",
+      "name": "Melinked",
+      "developer": "成都星阵地科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "Melinked｜成都星阵地科技有限公司｜包名：com.melink.android"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "Melinked｜成都星阵地科技有限公司｜包名：com.melink.android"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "Melinked｜成都星阵地科技有限公司｜包名：com.melink.android"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "此前已列入2026 年第三批《涉诈情况突出的APP名单》、2026 年第四批《涉诈情况突出的APP名单》。工业和信息化部已对该应用作出处置（已行政约谈）。"
+    },
+    {
+      "package": "com.tocia.faic.suyciayues",
+      "name": "SafeX",
+      "developer": "厦门莹动网星科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "SafeX｜厦门莹动网星科技有限公司｜包名：com.tocia.faic.suyciayues"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.eliteall.sweetalk",
+      "name": "Sweetalk",
+      "developer": "上海鹰飓网络科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "Sweetalk｜上海鹰飓网络科技有限公司｜包名：com.eliteall.sweetalk"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.wanliyin.app",
+      "name": "万里印",
+      "developer": "海南时旭科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "万里印｜海南时旭科技有限公司｜包名：com.wanliyin.app"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "万里印｜海南时旭科技有限公司｜包名：com.wanliyin.app"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.santiaotalk.im",
+      "name": "三条",
+      "developer": "北京佰陌科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "三条｜北京佰陌科技有限公司｜包名：com.santiaotalk.im"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.qihoo.magic.dAb1t2cldnL1lnLt92Yk_101",
+      "name": "云八赚",
+      "developer": "国富（郑州）网络科技集团有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "云八赚｜国富（郑州）网络科技集团有限公司｜包名：com.qihoo.magic.dAb1t2cldnL1lnLt92Yk_101"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "云八赚｜国富（郑州）网络科技集团有限公司｜包名：com.qihoo.magic.dAb1t2cldnL1lnLt92Yk_101"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.yun.shezhan",
+      "name": "云奢展",
+      "developer": "武汉云奢展网络科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "云奢展｜武汉云奢展网络科技有限公司｜包名：com.yun.shezhan"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.chat.yunyilian",
+      "name": "云易联",
+      "developer": "武汉市奈麦琦科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "云易联｜武汉市奈麦琦科技有限公司｜包名：com.chat.yunyilian"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.anxinim.zenchat",
+      "name": "任小聊",
+      "developer": "杭州安信博源科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "任小聊｜杭州安信博源科技有限公司｜包名：com.anxinim.zenchat"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "任小聊｜杭州安信博源科技有限公司｜包名：com.anxinim.zenchat"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.qiyemiliao.app",
+      "name": "企业密聊",
+      "developer": "南宁序澈网络科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "企业密聊｜南宁序澈网络科技有限公司｜包名：com.qiyemiliao.app"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.fcat.qlhui",
+      "name": "企聊汇",
+      "developer": "杭州肥猫小胖科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "企聊汇｜杭州肥猫小胖科技有限公司｜包名：com.fcat.qlhui"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.qiyin.app",
+      "name": "企音通",
+      "developer": "烟台启银科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "企音通｜烟台启银科技有限公司｜包名：com.qiyin.app"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.jingxinshkiaz.app",
+      "name": "净心时刻",
+      "developer": "广州一凡迪软件科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "净心时刻｜广州一凡迪软件科技有限公司｜包名：com.jingxinshkiaz.app"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "净心时刻｜广州一凡迪软件科技有限公司｜包名：com.jingxinshkiaz.app"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "此前已列入2026 年第三批《涉诈情况突出的APP名单》。工业和信息化部已对该应用作出处置（已取消备案）。"
+    },
+    {
+      "package": "uni.UNI8C317FA.youpu",
+      "name": "友圃",
+      "developer": "重庆友圃信息科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "友圃｜重庆友圃信息科技有限公司｜包名：uni.UNI8C317FA.youpu"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "友圃｜重庆友圃信息科技有限公司｜包名：uni.UNI8C317FA.youpu"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "友圃｜重庆友圃信息科技有限公司｜包名：uni.UNI8C317FA.youpu"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "此前已列入2026 年第三批《涉诈情况突出的APP名单》、2026 年第四批《涉诈情况突出的APP名单》。工业和信息化部已对该应用作出处置（已行政约谈）。"
+    },
+    {
+      "package": "com.yinjie.app",
+      "name": "因界",
+      "developer": "广州因界科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "因界｜广州因界科技有限公司｜包名：com.yinjie.app"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "因界｜广州因界科技有限公司｜包名：com.yinjie.app"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "此前已列入2026 年第三批《涉诈情况突出的APP名单》。工业和信息化部已对该应用作出处置（已取消备案）。"
+    },
+    {
+      "package": "com.tudou.im",
+      "name": "土豆密聊",
+      "developer": "成都九昊云天网络科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "土豆密聊｜成都九昊云天网络科技有限公司｜包名：com.tudou.im"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.majiaqishi.xiaoqiqiu",
+      "name": "城信",
+      "developer": "深圳市铄翰科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "城信｜深圳市铄翰科技有限公司｜包名：com.majiaqishi.xiaoqiqiu"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "城信｜深圳市铂翰科技有限公司｜包名：com.majiaqishi.xiaoqiqiu"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "城信｜深圳市铄翰科技有限公司｜包名：com.majiaqishi.xiaoqiqiu"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "此前已列入2026 年第三批《涉诈情况突出的APP名单》、2026 年第四批《涉诈情况突出的APP名单》。工业和信息化部已对该应用作出处置（已取消备案）。"
+    },
+    {
+      "package": "com.zifu.text.processor",
+      "name": "字符工匠",
+      "developer": "沈阳羽竹科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "字符工匠｜沈阳羽竹科技有限公司｜包名：com.zifu.text.processor"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "字符工匠｜沈阳羽竹科技有限公司｜包名：com.zifu.text.processor"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.chisuletter.write",
+      "name": "尺素寸心",
+      "developer": "青岛润壹青科技有限责任公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "尺素寸心｜青岛润壹青科技有限责任公司｜包名：com.chisuletter.write"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.xiaozhouintel.vo",
+      "name": "我的圈子",
+      "developer": "重庆小舟智能技术有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "我的圈子｜重庆小舟智能技术有限公司｜包名：com.xiaozhouintel.vo"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "我的圈子｜重庆小舟智能技术有限公司｜包名：com.xiaozhouintel.vo"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "此前已列入2026 年第三批《涉诈情况突出的APP名单》。工业和信息化部已对该应用作出处置（已行政约谈）。"
+    },
+    {
+      "package": "com.qiuxunkj.suoyanchat",
+      "name": "所言",
+      "developer": "哈尔滨秋寻互娱科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "所言｜哈尔滨秋寻互娱科技有限公司｜包名：com.qiuxunkj.suoyanchat"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "所言｜哈尔滨秋寻互娱科技有限公司｜包名：com.qiuxunkj.suoyanchat"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.sy.chat",
+      "name": "拾语",
+      "developer": "江西拾语科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "拾语｜江西拾语科技有限公司｜包名：com.sy.chat"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "拾语｜江西拾语科技有限公司｜包名：com.sy.chat"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.djxl.xinghe",
+      "name": "星核",
+      "developer": "陕西大桔小乐网络科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "星核｜陕西大桔小乐网络科技有限公司｜包名：com.djxl.xinghe"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.biyanpaidui.party",
+      "name": "晨语",
+      "developer": "嘉兴脉信科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "晨语｜嘉兴脉信科技有限公司｜包名：com.biyanpaidui.party"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "晨语｜嘉兴脉信科技有限公司｜包名：com.biyanpaidui.party"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.fengjunzhixiang.app.yy",
+      "name": "欲言",
+      "developer": "成都峰峻志祥科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "欲言｜成都峰峻志祥科技有限公司｜包名：com.fengjunzhixiang.app.yy"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "欲言｜成都峰峻志祥科技有限公司｜包名：com.fengjunzhixiang.app.yy"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "net.yanshengkeji.huoyu",
+      "name": "火鱼",
+      "developer": "成都焰生科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "火鱼｜成都焰生科技有限公司｜包名：net.yanshengkeji.huoyu"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "火鱼｜成都焰生科技有限公司｜包名：net.yanshengkeji.huoyu"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "此前已列入2026 年第三批《涉诈情况突出的APP名单》。工业和信息化部已对该应用作出处置（已行政约谈）。"
+    },
+    {
+      "package": "com.whfykeji.niuzhida",
+      "name": "牛直达",
+      "developer": "武汉福源广科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "牛直达｜武汉福源广科技有限公司｜包名：com.whfykeji.niuzhida"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "uni.UNI6F9A74E",
+      "name": "瞬息万联",
+      "developer": "四川瞬息万联科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "瞬息万联｜四川瞬息万联科技有限公司｜包名：uni.UNI6F9A74E"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.zhiliaohui.im",
+      "name": "知了汇",
+      "developer": "济南语径软件开发有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "知了汇｜济南语径软件开发有限公司｜包名：com.zhiliaohui.im"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.sulvyiwang.habit",
+      "name": "素履以往",
+      "developer": "青岛润壹青科技有限责任公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "素履以往｜青岛润壹青科技有限责任公司｜包名：com.sulvyiwang.habit"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.meiyuan.yuan",
+      "name": "美缘婚恋",
+      "developer": "北京悦缘科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "美缘婚恋｜北京悦缘科技有限公司｜包名：com.meiyuan.yuan"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.xxws.xxwsim",
+      "name": "艾米聊",
+      "developer": "浙江鑫信软件技术有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "艾米聊｜浙江鑫信软件技术有限公司｜包名：com.xxws.xxwsim"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "艾米聊｜浙江鑫信软件技术有限公司｜包名：com.xxws.xxwsim"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "top.maxim.im",
+      "name": "蓝莺IM",
+      "developer": "北京美信拓扑科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "蓝莺IM｜北京美信拓扑科技有限公司｜包名：top.maxim.im"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.lightalk.im.app",
+      "name": "轻言IM",
+      "developer": "镇雄满贯传媒有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "轻言IM｜镇雄满贯传媒有限公司｜包名：com.lightalk.im.app"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "lajochat.liaotin.com",
+      "name": "辣椒聊",
+      "developer": "重庆郁沁嘉科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "辣椒聊｜重庆郁沁嘉科技有限公司｜包名：lajochat.liaotin.com"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "辣椒聊｜重庆郁沁嘉科技有限公司｜包名：lajochat.liaotin.com"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "ry.asklink.mobile",
+      "name": "连连控",
+      "developer": "上海控控科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "连连控｜上海控控科技有限公司｜包名：ry.asklink.mobile"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "连连控｜上海控控科技有限公司｜包名：ry.asklink.mobile"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "连连控｜上海控控科技有限公司｜包名：ry.asklink.mobile"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "此前已列入2026 年第三批《涉诈情况突出的APP名单》、2026 年第四批《涉诈情况突出的APP名单》。工业和信息化部已对该应用作出处置（已行政约谈）。"
+    },
+    {
+      "package": "com.best_collection.best_collection_im_mobile",
+      "name": "长聊",
+      "developer": "广州宇罡网络安全技术有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "长聊｜广州宇罡网络安全技术有限公司｜包名：com.best_collection.best_collection_im_mobile"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "长聊｜广州宇盟网络安全技术有限公司｜包名：com.best_collection.best_collection_im_mobile"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "长聊｜广州宇罡网络安全技术有限公司｜包名：com.best_collection.best_collection_im_mobile"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "此前已列入2026 年第三批《涉诈情况突出的APP名单》、2026 年第四批《涉诈情况突出的APP名单》。工业和信息化部已对该应用作出处置（已取消备案）。"
+    },
+    {
+      "package": "com.index.ygl",
+      "name": "阳光聊",
+      "developer": "郑州英德格斯网络科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "阳光聊｜郑州英德格斯网络科技有限公司｜包名：com.index.ygl"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "阳光聊｜郑州英德格斯网络科技有限公司｜包名：com.index.ygl"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.xinbo.suibo",
+      "name": "随拨",
+      "developer": "江苏新播科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "随拨｜江苏新播科技有限公司｜包名：com.xinbo.suibo"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "随拨｜江苏新播科技有限公司｜包名：com.xinbo.suibo"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "此前已列入2026 年第三批《涉诈情况突出的APP名单》。工业和信息化部已对该应用作出处置（已行政约谈）。"
+    },
+    {
+      "package": "com.winddwellingtales.pront",
+      "name": "风栖物语",
+      "developer": "海口朗誉恒辰商贸有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "风栖物语｜海口朗誉恒辰商贸有限公司｜包名：com.winddwellingtales.pront"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.sven.yunphonecontroller",
+      "name": "飞鸽远程控制",
+      "developer": "厦门松山排科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/jgsj/waj/gzdt/art/2026/art_2c00d9154fe14d8bbb0f69dc8faf9855.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第三批）》，附件《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-11-16",
+          "url": "https://www.miit.gov.cn/cms_files/filemanager/1226211233/attach/202611/d34ee5c009ad439aa8f5d92964a472e8.pdf",
+          "note": "飞鸽远程控制｜厦门松山排科技有限公司｜包名：com.sven.yunphonecontroller"
+        },
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "飞鸽远程控制｜厦门松山排科技有限公司｜包名：com.sven.yunphonecontroller"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "net.yunqiniao.ourchat",
+      "name": "云企聊",
+      "developer": "海口秀英区塌掩科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "云企聊｜海口秀英区塌掩科技有限公司｜包名：net.yunqiniao.ourchat"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "工业和信息化部已对该应用作出处置（已行政约谈）。"
+    },
+    {
+      "package": "com.cqqkk.qkk.app",
+      "name": "企快快",
+      "developer": "重庆企快快科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "企快快｜重庆企快快科技有限公司｜包名：com.cqqkk.qkk.app"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "工业和信息化部已对该应用作出处置（已行政约谈）。"
+    },
+    {
+      "package": "com.zhunshixinda.zhunshiim",
+      "name": "准时信达",
+      "developer": "四川启创星达科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "准时信达｜四川启创星达科技有限公司｜包名：com.zhunshixinda.zhunshiim"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "工业和信息化部已对该应用作出处置（已行政约谈）。"
+    },
+    {
+      "package": "ink.glyn.app",
+      "name": "向飞讯",
+      "developer": "南曦合鼎企业发展（广州）有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "向飞讯｜南曦合鼎企业发展（广州）有限公司｜包名：ink.glyn.app"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "工业和信息化部已对该应用作出处置（已取消备案）。"
+    },
+    {
+      "package": "com.sxx.app",
+      "name": "商小信",
+      "developer": "重庆商小信科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "商小信｜重庆商小信科技有限公司｜包名：com.sxx.app"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "工业和信息化部已对该应用作出处置（已行政约谈）。"
+    },
+    {
+      "package": "uni.UNIB003BB1",
+      "name": "康益荟",
+      "developer": "海南荣尚技术有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "康益荟｜海南荣尚技术有限公司｜包名：uni.UNIB003BB1"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "工业和信息化部已对该应用作出处置（已行政约谈）。"
+    },
+    {
+      "package": "com.memorycapsule.timebox",
+      "name": "时光回信",
+      "developer": "重庆嘉辰恒科科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "时光回信｜重庆嘉辰恒科科技有限公司｜包名：com.memorycapsule.timebox"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "工业和信息化部已对该应用作出处置（已取消备案）。"
+    },
+    {
+      "package": "com.shunxishanxin.shanxin",
+      "name": "瞬息闪信",
+      "developer": "武汉市本祥然科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "瞬息闪信｜武汉市本祥然科技有限公司｜包名：com.shunxishanxin.shanxin"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "uni.app.UNI5254FA5",
+      "name": "科途通",
+      "developer": "成都瑞云科途科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "科途通｜成都瑞云科途科技有限公司｜包名：uni.app.UNI5254FA5"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.bajiao.im.liaoqi",
+      "name": "聊起",
+      "developer": "广州尔畅科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "聊起｜广州尔畅科技有限公司｜包名：com.bajiao.im.liaoqi"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "工业和信息化部已对该应用作出处置（已取消备案）。"
+    },
+    {
+      "package": "com.floramood.gardenmind",
+      "name": "触景生花",
+      "developer": "重庆昭宁科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "触景生花｜重庆昭宁科技有限公司｜包名：com.floramood.gardenmind"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "工业和信息化部已对该应用作出处置（已取消备案）。"
+    },
+    {
+      "package": "com.yuda.app.chat",
+      "name": "语达",
+      "developer": "广西浩芸沉科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "语达｜广西浩芸沉科技有限公司｜包名：com.yuda.app.chat"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "工业和信息化部已对该应用作出处置（已行政约谈）。"
+    },
+    {
+      "package": "com.nov.crow",
+      "name": "趣创云",
+      "developer": "吃不饱（宁波）信息技术服务有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "趣创云｜吃不饱（宁波）信息技术服务有限公司｜包名：com.nov.crow"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.lianqujiaoyou.chat",
+      "name": "连趣",
+      "developer": "苏州魅趣网络科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "连趣｜苏州魅趣网络科技有限公司｜包名：com.lianqujiaoyou.chat"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "工业和信息化部已对该应用作出处置（已行政约谈）。"
+    },
+    {
+      "package": "cn.sytbbd.tongyue",
+      "name": "通跃",
+      "developer": "郑州晟佑通信息技术有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "通跃｜郑州晟佑通信息技术有限公司｜包名：cn.sytbbd.tongyue"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "xyz.xtt.tongtong",
+      "name": "通通",
+      "developer": "海南通通智能科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "通通｜海南通通智能科技有限公司｜包名：xyz.xtt.tongtong"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "工业和信息化部已对该应用作出处置（已行政约谈）。"
+    },
+    {
+      "package": "app.yayanhuiread.im.cipherlink.a20260629.k9m7x4q2r8v6n3p1",
+      "name": "雅言慧读",
+      "developer": "南京念归科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件1《涉诈情况突出的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "雅言慧读｜南京念归科技有限公司｜包名：app.yayanhuiread.im.cipherlink.a20260629.k9m7x4q2r8v6n3p1"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "被公安机关通报：被不法分子利用实施电信网络诈骗活动。这类聊天、转账类应用常见于诈骗分子诱导安装；如确认是家人自己在用，请取消勾选。"
+    },
+    {
+      "package": "com.tgkw.imflutter",
+      "name": "飞舟",
+      "developer": "巧夺天宫（深圳）科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "飞舟｜巧夺天宫（深圳）科技有限公司｜包名：com.tgkw.imflutter"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "工业和信息化部已对该应用作出处置（已取消备案）。"
+    },
+    {
+      "package": "com.flycrytp.chat",
+      "name": "飞飞",
+      "developer": "海南很多米网络科技有限公司",
+      "behaviors": [
+        "欺诈"
+      ],
+      "evidence": [
+        {
+          "source": "工业和信息化部",
+          "date": "2026-12-16",
+          "url": "https://www.miit.gov.cn/xwfb/gxdt/sjdt/art/2026/art_63d2c22fa59c47beb6ed56026fa42b22.html",
+          "note": "《关于涉诈情况突出APP的通报（2026年第四批）》，附件2《已处置的APP名单》列有此应用的包名"
+        },
+        {
+          "source": "工业和信息化部（名单附件）",
+          "date": "2026-12-16",
+          "url": "https://www.cqn.com.cn/pp/att/2026-12/17/2c886f88-7a08-4d50-b694-3223f9314e55.pdf",
+          "note": "飞飞｜海南很多米网络科技有限公司｜包名：com.flycrytp.chat"
+        }
+      ],
+      "confidence": "confirmed",
+      "action": "uninstall",
+      "notes": "工业和信息化部已对该应用作出处置（已取消备案）。"
+    }
+  ]
+}

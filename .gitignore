@@ -1,0 +1,15 @@
+debug/
+target/
+*.log
+
+# 本地工具/会话产物（不入库）
+.v2c/
+.video_agent/
+.zcode/
+generated-images/
+
+# 本地试跑 .github/scripts/package.sh 的产物
+/dist/
+
+# 内部的目标与规格记录，不进仓库（本地保留）
+/.goal/

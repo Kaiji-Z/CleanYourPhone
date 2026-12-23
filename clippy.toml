@@ -1,0 +1,12 @@
+disallowed-types = [
+    { path = "iced::widget::Text", reason = "Use [`crate::gui::widgets::text`] instead. For further details, see #523 and #858" },
+]
+
+disallowed-methods= [
+    { path = "iced::widget::text", reason = "Use [`crate::gui::widgets::text`] instead. For further details, see #523 and #858" },
+]
+
+# data/ 规则库经 include_str! 编译进二进制（AGENTS.md 开工必读 5），china_vendor.json
+# 扩充厂商覆盖后超过默认 1MiB 阈值；内嵌是本项目的设计，放宽而不是绕过。
+# GKD 官方 APK（约 4.5MB）同样编译期内嵌（cyp/gkd.rs），所以再放宽一档
+max-include-file-size = 5_000_000

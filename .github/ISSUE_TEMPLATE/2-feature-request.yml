@@ -1,0 +1,24 @@
+name: 功能建议
+description: 希望擦机增加或改进什么
+title: "建议："
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: 想要什么
+      description: 它解决什么问题、是给谁用的。擦机是给「子女替爸妈清理手机」设计的，不做的几件事见 README 的「明确不做」。
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: 现在是怎么应付这个问题的
+      description: 可选。有没有别的办法、别的软件能做到？
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: 确认
+      options:
+        - label: 我搜索过，没有相同的建议。
+          required: true

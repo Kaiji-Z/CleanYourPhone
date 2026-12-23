@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "updated": "2026-12-20",
+  "apps": [
+    {
+      "package": "com.jiuyu.sptcc.cordova",
+      "name": "上海公共交通卡",
+      "category": "出行",
+      "url": "https://app.mi.com/details?id=com.jiuyu.sptcc.cordova"
+    },
+    {
+      "package": "com.tianlutech.ebus",
+      "name": "北京公交",
+      "category": "出行",
+      "url": "https://app.mi.com/details?id=com.tianlutech.ebus"
+    },
+    {
+      "package": "com.chinarainbow.tft",
+      "name": "天府通",
+      "category": "出行",
+      "url": "https://app.mi.com/details?id=com.chinarainbow.tft"
+    },
+    {
+      "package": "com.lingnanpass",
+      "name": "岭南通",
+      "category": "出行",
+      "url": "https://app.mi.com/details?id=com.lingnanpass"
+    },
+    {
+      "package": "com.ncape.wht",
+      "name": "武汉通行",
+      "category": "出行",
+      "url": "https://sj.qq.com/appdetail/com.ncape.wht"
+    },
+    {
+      "package": "com.szt.pay",
+      "name": "深圳通",
+      "category": "出行",
+      "url": "https://app.mi.com/details?id=com.szt.pay"
+    },
+    {
+      "package": "com.MobileTicket",
+      "name": "铁路12306",
+      "category": "出行",
+      "url": "https://app.mi.com/details?id=com.MobileTicket"
+    },
+    {
+      "package": "cn.hsa.app",
+      "name": "国家医保服务平台",
+      "category": "医疗",
+      "url": "https://app.mi.com/details?id=cn.hsa.app"
+    },
+    {
+      "package": "com.unionpay",
+      "name": "云闪付",
+      "category": "支付",
+      "url": "https://app.mi.com/details?id=com.unionpay"
+    },
+    {
+      "package": "com.eg.android.AlipayGphone",
+      "name": "支付宝",
+      "category": "支付",
+      "url": "https://app.mi.com/details?id=com.eg.android.AlipayGphone"
+    },
+    {
+      "package": "cn.gov.tax.its",
+      "name": "个人所得税",
+      "category": "政务",
+      "url": "https://app.mi.com/details?id=cn.gov.tax.its"
+    },
+    {
+      "package": "com.hicorenational.antifraud",
+      "name": "国家反诈中心",
+      "category": "政务",
+      "url": "https://app.mi.com/details?id=com.hicorenational.antifraud"
+    },
+    {
+      "package": "com.hanweb.android.zhejiang.activity",
+      "name": "浙里办",
+      "category": "政务",
+      "url": "https://app.mi.com/details?id=com.hanweb.android.zhejiang.activity"
+    },
+    {
+      "package": "com.iflytek.oshall.ahzwfw",
+      "name": "皖事通",
+      "category": "政务",
+      "url": "https://app.mi.com/details?id=com.iflytek.oshall.ahzwfw"
+    },
+    {
+      "package": "com.digitalgd.dgyss",
+      "name": "粤省事",
+      "category": "政务",
+      "url": "https://app.mi.com/details?id=com.digitalgd.dgyss"
+    },
+    {
+      "package": "mobi.w3studio.apps.android.shsmy.phone",
+      "name": "随申办",
+      "category": "政务",
+      "url": "https://app.mi.com/details?id=mobi.w3studio.apps.android.shsmy.phone"
+    },
+    {
+      "package": "com.ct.client",
+      "name": "中国电信",
+      "category": "运营商",
+      "url": "https://app.mi.com/details?id=com.ct.client"
+    },
+    {
+      "package": "com.greenpoint.android.mc10086.activity",
+      "name": "中国移动",
+      "category": "运营商",
+      "url": "https://app.mi.com/details?id=com.greenpoint.android.mc10086.activity"
+    },
+    {
+      "package": "com.sinovatech.unicom.ui",
+      "name": "中国联通",
+      "category": "运营商",
+      "url": "https://app.mi.com/details?id=com.sinovatech.unicom.ui"
+    },
+    {
+      "package": "com.tencent.mobileqq",
+      "name": "QQ",
+      "category": "通讯",
+      "url": "https://app.mi.com/details?id=com.tencent.mobileqq"
+    },
+    {
+      "package": "com.tencent.mm",
+      "name": "微信",
+      "category": "通讯",
+      "url": "https://app.mi.com/details?id=com.tencent.mm"
+    },
+    {
+      "package": "com.ecitic.bank.mobile",
+      "name": "中信银行",
+      "category": "银行",
+      "url": "https://app.mi.com/details?id=com.ecitic.bank.mobile"
+    },
+    {
+      "package": "com.chinamworld.bocmbci",
+      "name": "中国银行",
+      "category": "银行",
+      "url": "https://app.mi.com/details?id=com.chinamworld.bocmbci"
+    },
+    {
+      "package": "com.bankcomm.Bankcomm",
+      "name": "交通银行",
+      "category": "银行",
+      "url": "https://app.mi.com/details?id=com.bankcomm.Bankcomm"
+    },
+    {
+      "package": "com.cebbank.mobile.cemb",
+      "name": "光大银行",
+      "category": "银行",
+      "url": "https://app.mi.com/details?id=com.cebbank.mobile.cemb"
+    },
+    {
+      "package": "com.cib.cibmb",
+      "name": "兴业银行",
+      "category": "银行",
+      "url": "https://app.mi.com/details?id=com.cib.cibmb"
+    },
+    {
+      "package": "com.android.bankabc",
+      "name": "农业银行",
+      "category": "银行",
+      "url": "https://app.mi.com/details?id=com.android.bankabc"
+    },
+    {
+      "package": "com.hxb.mobile.client",
+      "name": "华夏银行",
+      "category": "银行",
+      "url": "https://app.mi.com/details?id=com.hxb.mobile.client"
+    },
+    {
+      "package": "com.icbc",
+      "name": "工商银行",
+      "category": "银行",
+      "url": "https://app.mi.com/details?id=com.icbc"
+    },
+    {
+      "package": "com.pingan.paces.ccms",
+      "name": "平安银行",
+      "category": "银行",
+      "url": "https://app.mi.com/details?id=com.pingan.paces.ccms"
+    },
+    {
+      "package": "com.cgbchina.xpt",
+      "name": "广发银行",
+      "category": "银行",
+      "url": "https://app.mi.com/details?id=com.cgbchina.xpt"
+    },
+    {
+      "package": "com.chinamworld.main",
+      "name": "建设银行",
+      "category": "银行",
+      "url": "https://app.mi.com/details?id=com.chinamworld.main"
+    },
+    {
+      "package": "cmb.pb",
+      "name": "招商银行",
+      "category": "银行",
+      "url": "https://app.mi.com/details?id=cmb.pb"
+    },
+    {
+      "package": "cn.com.cmbc.newmbank",
+      "name": "民生银行",
+      "category": "银行",
+      "url": "https://app.mi.com/details?id=cn.com.cmbc.newmbank"
+    },
+    {
+      "package": "cn.com.spdb.mobilebank.per",
+      "name": "浦发银行",
+      "category": "银行",
+      "url": "https://app.mi.com/details?id=cn.com.spdb.mobilebank.per"
+    },
+    {
+      "package": "com.yitong.mbank.psbc",
+      "name": "邮储银行",
+      "category": "银行",
+      "url": "https://app.mi.com/details?id=com.yitong.mbank.psbc"
+    }
+  ],
+  "labelKeywords": [
+    "银行",
+    "医院",
+    "医保",
+    "社保",
+    "公积金",
+    "政务",
+    "税务",
+    "反诈",
+    "支付",
+    "农信",
+    "信用社",
+    "市民卡",
+    "一卡通",
+    "云闪付"
+  ]
+}

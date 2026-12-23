@@ -1,0 +1,24 @@
+[package]
+name = "cyp-tools"
+version.workspace = true
+authors.workspace = true
+license.workspace = true
+repository.workspace = true
+edition.workspace = true
+publish = false
+description = "CleanYourPhone 规则库工具：校验、官方通报导入、第三方清单合并"
+
+[dependencies]
+cyp-core = { path = "../../crates/cyp-core" }
+clap = { workspace = true, features = ["derive"] }
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+regex = "1"
+ureq = { workspace = true, features = ["json", "gzip"] }
+json5 = "1"
+# 通报附件 PDF 的文本提取（纯 Rust；夹具来自真实通报，见 miit.rs）
+pdf-extract = "0.7"
+
+# 不继承 workspace lints：workspace 的 `undocumented_unsafe_blocks = forbid` 会和
+# clap 派生代码里的 allow 冲突（E0453），上游几个 crate 也都不继承

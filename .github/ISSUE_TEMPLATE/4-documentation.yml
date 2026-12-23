@@ -1,0 +1,25 @@
+name: 文档问题
+description: README、界面里的文字、内置的手机指引有错、不清楚或者缺了
+title: "文档："
+labels: ["documentation"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: 在哪里
+      description: 哪个文件、哪一页，或者界面上哪句话
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 哪里有问题、应该是什么
+    validations:
+      required: true
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: 确认
+      options:
+        - label: 我搜索过，没有相同的 issue。
+          required: true

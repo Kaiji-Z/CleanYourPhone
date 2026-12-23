@@ -1,0 +1,55 @@
+name: 真机反馈
+description: 你在一台真机上用擦机走了一遍，告诉大家结果如何
+title: "真机："
+labels: ["device-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        模拟器覆盖不了国行系统的实际表现，所以最缺的就是这份反馈：顺利和不顺利都欢迎。
+
+        请只写你亲眼看到的结果。遇到变砖、无法开机这类情况，请另外提一份「问题反馈」，并附上操作序列。
+  - type: input
+    id: phone
+    attributes:
+      label: 手机品牌、型号和系统版本
+      description: 例如：小米 14，HyperOS 2.0 / Android 14
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 擦机版本
+      placeholder: v1.3.1
+    validations:
+      required: true
+  - type: checkboxes
+    id: steps
+    attributes:
+      label: 走通了哪些
+      options:
+        - label: 连接手机
+        - label: 体检
+        - label: 确认清理（真执行，不是演练）
+        - label: 加固
+        - label: GKD 一键安装
+        - label: 保存报告
+  - type: textarea
+    id: usb-debug
+    attributes:
+      label: 打开 USB 调试的实际步骤
+      description: 如果和软件里写的不一样，请写下你手机上的实际路径。
+  - type: textarea
+    id: result
+    attributes:
+      label: 结果
+      description: 哪些顺利、哪些不对劲、哪些预装组件停用后出了问题（或者停用后完全没事）。有截图更好。
+    validations:
+      required: true
+  - type: checkboxes
+    id: acknowledgements
+    attributes:
+      label: 确认
+      options:
+        - label: 以上是我在真机上亲眼看到的结果。
+          required: true

@@ -1,0 +1,2 @@
+# 发版用的脚本必须保持 LF 换行：bash 不认 CRLF，Windows 上检出时不要转换
+*.sh text eol=lf

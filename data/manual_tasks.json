@@ -1,0 +1,462 @@
+{
+  "schema": 1,
+  "updated": "2026-12-20",
+  "generic": {
+    "label": "其它安卓手机",
+    "connect": [
+      {
+        "id": "generic-dev",
+        "title": "打开开发者选项",
+        "detail": "设置 → 关于手机 → 连续点击「版本号」7 次，直到提示「您已处于开发者模式」。",
+        "path": "设置 → 关于手机 → 版本号"
+      },
+      {
+        "id": "generic-usb",
+        "title": "打开 USB 调试",
+        "detail": "返回设置，找到「开发者选项」（通常在「系统」或「更多设置」里），打开「USB 调试」。本工具的「打开设置页」按钮可以直接跳到这个页面。",
+        "path": "设置 → 系统 → 开发者选项 → USB 调试",
+        "adbOpen": "am start -a android.settings.APPLICATION_DEVELOPMENT_SETTINGS"
+      },
+      {
+        "id": "generic-allow",
+        "title": "连接电脑并允许调试",
+        "detail": "用数据线把手机连到电脑。手机上弹出「允许 USB 调试吗？」时，勾选「始终允许使用这台计算机进行调试」，再点「允许」。"
+      },
+      {
+        "id": "generic-trouble",
+        "title": "如果一直连不上",
+        "detail": "① 拔掉数据线重新插一次；② 下拉通知栏，把 USB 用途选成「文件传输」；③ 换一根能传数据的线（有些充电线不能传数据）；④ 换一个 USB 接口，不要经过 USB 集线器。"
+      }
+    ],
+    "hardening": [
+      {
+        "id": "g-adblock",
+        "title": "关闭系统的个性化广告",
+        "detail": "各品牌路径不同，见下方的品牌清单。关掉以后系统应用里的广告不再按兴趣推送，数量也会少很多。",
+        "path": "设置 → 隐私 → 广告",
+        "adbOpen": "am start -a android.settings.PRIVACY_SETTINGS"
+      },
+      {
+        "id": "g-store",
+        "title": "关闭应用商店的推荐",
+        "detail": "打开手机自带的应用商店，在「我的 → 设置」里关掉「消息推送」「应用更新提醒」「热门推荐」这类开关，避免它不停推荐安装应用。"
+      },
+      {
+        "id": "g-unknown",
+        "title": "检查「安装未知应用」权限",
+        "detail": "列表里不应该有来路不明的应用。点开可疑的应用，关掉「允许来自此来源的应用」。清理步骤里能自动收回这项权限，这里只是复查。",
+        "path": "设置 → 应用 → 特殊应用权限 → 安装未知应用",
+        "adbOpen": "am start -a android.settings.MANAGE_UNKNOWN_APP_SOURCES"
+      },
+      {
+        "id": "g-accessibility",
+        "title": "检查无障碍服务",
+        "detail": "除了读屏软件、亲友远程协助这类确实用得上的，其它的都应该关闭。流氓应用常靠它自动点广告。",
+        "path": "设置 → 无障碍（辅助功能）→ 已下载的应用",
+        "adbOpen": "am start -a android.settings.ACCESSIBILITY_SETTINGS"
+      },
+      {
+        "id": "g-wechat",
+        "title": "微信：关闭免密支付和自动续费",
+        "detail": "逐项检查，不认识的一律关闭。这是老人被“悄悄扣钱”最常见的入口。",
+        "path": "微信 → 我 → 服务 → 钱包 → 支付设置 → 自动续费 / 免密支付"
+      },
+      {
+        "id": "g-alipay",
+        "title": "支付宝：关闭免密支付和自动扣款",
+        "detail": "逐项检查，不认识的一律关闭。顺手打开「安全中心 → 安全守护」，把大额转账提醒打开。",
+        "path": "支付宝 → 我的 → 设置（右上角齿轮）→ 支付设置 → 免密支付 / 自动扣款"
+      },
+      {
+        "id": "g-launcher",
+        "title": "换成极简模式（老人桌面）",
+        "detail": "各品牌都有字体更大、图标更少、只能放常用应用的模式，见下方品牌清单。不会影响已经装好的应用。"
+      },
+      {
+        "id": "g-notify",
+        "title": "关掉不需要的应用通知",
+        "detail": "广告和诱导点击大多是从通知栏进来的。只保留微信、电话、短信、银行类的通知，其余应用的通知关掉。",
+        "path": "设置 → 通知 → 应用通知",
+        "adbOpen": "am start -a android.settings.NOTIFICATION_SETTINGS"
+      },
+      {
+        "id": "g-usb-off",
+        "title": "用完后关闭 USB 调试",
+        "detail": "调试模式开着不会自己出问题，但关掉更稳妥，也免得被别的软件利用。加固页可以自动帮你关。"
+      }
+    ]
+  },
+  "vendors": {
+    "xiaomi": {
+      "label": "小米 / 红米（MIUI、澎湃 OS）",
+      "drivers": "一般不需要额外安装驱动。Windows 识别不到时，换数据线或 USB 接口即可。",
+      "connect": [
+        {
+          "id": "xm-account",
+          "title": "先登录小米账号并插好 SIM 卡",
+          "detail": "国行系统要求手机已登录小米账号、插着 SIM 卡并联网，否则「USB 调试」开关是灰色的，打不开。这是小米的防刷机限制。",
+          "path": "设置 → 小米账号 → 登录"
+        },
+        {
+          "id": "xm-dev",
+          "title": "打开开发者选项",
+          "detail": "设置 → 我的设备 → 全部参数与信息 → 连续点击「OS 版本」7 次（老系统点的是「MIUI 版本」）。",
+          "path": "设置 → 我的设备 → 全部参数与信息 → OS 版本"
+        },
+        {
+          "id": "xm-usb",
+          "title": "打开 USB 调试",
+          "detail": "设置 → 更多设置 → 开发者选项 → 打开「USB 调试」，弹窗点「确定」。只需要「USB 调试」，不用打开「USB 调试（安全设置）」。",
+          "path": "设置 → 更多设置 → 开发者选项 → USB 调试",
+          "adbOpen": "am start -a android.settings.APPLICATION_DEVELOPMENT_SETTINGS"
+        },
+        {
+          "id": "xm-allow",
+          "title": "连接电脑并允许调试",
+          "detail": "用数据线连上电脑。手机弹出「允许 USB 调试吗？」时，勾选「始终允许使用这台计算机进行调试」，再点「允许」。如果又弹出「是否允许访问手机数据」，也点「允许」。"
+        }
+      ],
+      "hardening": [
+        {
+          "id": "xm-ads",
+          "title": "关闭系统个性化广告",
+          "detail": "关掉以后，系统应用里的广告不再按兴趣推送。",
+          "path": "设置 → 密码与安全 → 系统安全 → 广告服务 → 关闭「个性化广告推荐」"
+        },
+        {
+          "id": "xm-lockscreen",
+          "title": "关闭锁屏画报",
+          "detail": "锁屏会轮播图片和资讯，既费电又容易误点。",
+          "path": "设置 → 桌面、锁屏与壁纸（或「壁纸与个性化」）→ 锁屏 → 关闭「锁屏画报」"
+        },
+        {
+          "id": "xm-appvault",
+          "title": "关闭负一屏的推荐内容",
+          "detail": "桌面向右滑那一页会推资讯和广告。",
+          "path": "桌面右滑到负一屏 → 右上角设置 → 关闭「推荐内容」（或直接关闭负一屏）"
+        },
+        {
+          "id": "xm-sysapps",
+          "title": "关掉系统应用里的「推荐」",
+          "detail": "天气、日历、下载管理、手机管家、文件夹等都有各自的推荐开关，逐个关掉。",
+          "path": "设置 → 应用设置 → 系统应用设置",
+          "adbOpen": "am start -a android.settings.APPLICATION_SETTINGS"
+        },
+        {
+          "id": "xm-folder",
+          "title": "关掉桌面文件夹的「猜你喜欢」",
+          "detail": "长按桌面上的文件夹，把「猜你想找」「热门应用」这类开关关掉。",
+          "path": "长按桌面文件夹 → 关闭推荐开关"
+        },
+        {
+          "id": "xm-store",
+          "title": "关闭应用商店的推荐和推送",
+          "detail": "应用商店会不停提醒更新、推荐热门应用。",
+          "path": "应用商店 → 我的 → 设置 → 关闭「消息推送」「应用更新提醒」「热门推荐」"
+        },
+        {
+          "id": "xm-simple",
+          "title": "打开极简模式",
+          "detail": "图标和字体更大，只保留常用应用，更适合老人。",
+          "path": "设置 → 桌面 → 桌面模式 → 极简模式"
+        }
+      ]
+    },
+    "huawei": {
+      "label": "华为（EMUI、鸿蒙 4 及以下）",
+      "drivers": "Windows 一般自带驱动。识别不到时，在电脑上安装华为官方的「HiSuite」后再试。",
+      "connect": [
+        {
+          "id": "hw-dev",
+          "title": "打开开发者选项",
+          "detail": "设置 → 关于手机 → 连续点击「版本号」7 次，按提示输入锁屏密码。",
+          "path": "设置 → 关于手机 → 版本号"
+        },
+        {
+          "id": "hw-usb",
+          "title": "打开 USB 调试",
+          "detail": "设置 → 系统和更新 → 开发人员选项 → 打开「USB 调试」，同时打开「“仅充电”模式下允许 ADB 调试」，否则电脑识别不到手机。",
+          "path": "设置 → 系统和更新 → 开发人员选项",
+          "adbOpen": "am start -a android.settings.APPLICATION_DEVELOPMENT_SETTINGS"
+        },
+        {
+          "id": "hw-allow",
+          "title": "连接电脑并允许调试",
+          "detail": "用数据线连上电脑。手机弹出「是否允许 USB 调试？」时，勾选「始终允许使用这台计算机进行调试」，再点「允许」。"
+        },
+        {
+          "id": "hw-next",
+          "title": "如果系统是 HarmonyOS NEXT（原生鸿蒙）",
+          "detail": "「关于手机」里写着 HarmonyOS NEXT 或 HarmonyOS 5 的手机不支持 ADB 调试，本工具连不上。可以在手机上打开「纯净模式」，由系统拦截不良应用。",
+          "path": "设置 → 隐私和安全 → 纯净模式"
+        }
+      ],
+      "hardening": [
+        {
+          "id": "hw-ads",
+          "title": "关闭个性化广告",
+          "detail": "关掉以后系统应用里的广告不再按兴趣推送。",
+          "path": "设置 → 隐私 → 广告与隐私 → 关闭「个性化广告」、打开「限制广告跟踪」",
+          "adbOpen": "am start -a android.settings.PRIVACY_SETTINGS"
+        },
+        {
+          "id": "hw-magazine",
+          "title": "关闭杂志锁屏",
+          "detail": "锁屏会轮播杂志图片，费电也容易误点。",
+          "path": "设置 → 桌面和壁纸 → 杂志锁屏 → 关闭"
+        },
+        {
+          "id": "hw-pure",
+          "title": "开启纯净模式",
+          "detail": "开启后，系统会拦截诱导安装的应用和高风险应用，安装前需要二次确认。",
+          "path": "设置 → 系统和更新 → 纯净模式"
+        },
+        {
+          "id": "hw-assistant",
+          "title": "关闭负一屏（智慧助手今天）的资讯",
+          "detail": "桌面向右滑那一页会推资讯和广告。",
+          "path": "桌面右滑到负一屏 → 设置 → 关闭「资讯」或关闭负一屏"
+        },
+        {
+          "id": "hw-store",
+          "title": "关闭应用市场的推荐",
+          "detail": "应用市场会推荐安装应用、提醒更新。",
+          "path": "应用市场 → 我的 → 设置 → 关闭「消息提醒」「应用更新提示」"
+        },
+        {
+          "id": "hw-simple",
+          "title": "打开简易模式",
+          "detail": "图标和字体更大，桌面只保留常用应用。",
+          "path": "设置 → 系统和更新 → 简易模式"
+        }
+      ]
+    },
+    "honor": {
+      "label": "荣耀（MagicOS）",
+      "drivers": "Windows 一般自带驱动。",
+      "connect": [
+        {
+          "id": "ho-dev",
+          "title": "打开开发者选项",
+          "detail": "设置 → 关于手机 → 连续点击「版本号」7 次，按提示输入锁屏密码。",
+          "path": "设置 → 关于手机 → 版本号"
+        },
+        {
+          "id": "ho-usb",
+          "title": "打开 USB 调试",
+          "detail": "设置 → 系统和更新 → 开发人员选项 → 打开「USB 调试」，同时打开「“仅充电”模式下允许 ADB 调试」。",
+          "path": "设置 → 系统和更新 → 开发人员选项",
+          "adbOpen": "am start -a android.settings.APPLICATION_DEVELOPMENT_SETTINGS"
+        },
+        {
+          "id": "ho-allow",
+          "title": "连接电脑并允许调试",
+          "detail": "用数据线连上电脑。手机弹出「是否允许 USB 调试？」时，勾选「始终允许使用这台计算机进行调试」，再点「允许」。"
+        }
+      ],
+      "hardening": [
+        {
+          "id": "ho-ads",
+          "title": "关闭个性化广告",
+          "detail": "关掉以后系统应用里的广告不再按兴趣推送。",
+          "path": "设置 → 隐私 → 广告与隐私 → 关闭「个性化广告」、打开「限制广告跟踪」"
+        },
+        {
+          "id": "ho-magazine",
+          "title": "关闭杂志锁屏",
+          "detail": "锁屏会轮播杂志图片，费电也容易误点。",
+          "path": "设置 → 桌面和壁纸 → 杂志锁屏 → 关闭"
+        },
+        {
+          "id": "ho-store",
+          "title": "关闭应用市场的推荐",
+          "detail": "应用市场会推荐安装应用、提醒更新。",
+          "path": "应用市场 → 我的 → 设置 → 关闭「消息提醒」「应用更新提示」"
+        },
+        {
+          "id": "ho-simple",
+          "title": "打开简易模式",
+          "detail": "图标和字体更大，桌面只保留常用应用。",
+          "path": "设置 → 系统和更新 → 简易模式"
+        }
+      ]
+    },
+    "oppo": {
+      "label": "OPPO / 一加 / 真我（ColorOS）",
+      "drivers": "Windows 一般自带驱动。",
+      "connect": [
+        {
+          "id": "op-dev",
+          "title": "打开开发者选项",
+          "detail": "设置 → 关于本机 → 连续点击「版本信息」7 次，按提示输入锁屏密码。",
+          "path": "设置 → 关于本机 → 版本信息"
+        },
+        {
+          "id": "op-usb",
+          "title": "打开 USB 调试",
+          "detail": "设置 → 其他设置 → 开发者选项 → 打开「USB 调试」，弹窗点「确定」。",
+          "path": "设置 → 其他设置 → 开发者选项 → USB 调试",
+          "adbOpen": "am start -a android.settings.APPLICATION_DEVELOPMENT_SETTINGS"
+        },
+        {
+          "id": "op-allow",
+          "title": "连接电脑并允许调试",
+          "detail": "用数据线连上电脑。手机弹出「允许 USB 调试吗？」时，勾选「一律允许使用这台计算机进行调试」，再点「允许」。识别不到时，下拉通知栏把 USB 用途改成「文件传输」。"
+        }
+      ],
+      "hardening": [
+        {
+          "id": "op-ads",
+          "title": "关闭个性化广告推荐",
+          "detail": "关掉以后系统应用里的广告不再按兴趣推送。",
+          "path": "设置 → 隐私 → 广告与隐私 → 关闭「个性化广告推荐」"
+        },
+        {
+          "id": "op-lockscreen",
+          "title": "关闭乐划锁屏（锁屏杂志）",
+          "detail": "锁屏会轮播图片和资讯，费电也容易误点。",
+          "path": "设置 → 桌面与锁屏 → 乐划锁屏 → 关闭"
+        },
+        {
+          "id": "op-store",
+          "title": "关闭软件商店的推荐",
+          "detail": "软件商店会推荐安装应用、提醒更新。",
+          "path": "软件商店 → 我的 → 设置 → 关闭「消息推送」「应用更新提醒」"
+        },
+        {
+          "id": "op-simple",
+          "title": "打开简易模式",
+          "detail": "图标和字体更大，桌面只保留常用应用。",
+          "path": "设置 → 特色功能 → 简易模式"
+        }
+      ]
+    },
+    "vivo": {
+      "label": "vivo / iQOO（OriginOS、FuntouchOS）",
+      "drivers": "Windows 一般自带驱动。",
+      "connect": [
+        {
+          "id": "vv-dev",
+          "title": "打开开发者选项",
+          "detail": "设置 → 关于手机 → 软件版本信息 → 连续点击「软件版本号」7 次，按提示输入锁屏密码。",
+          "path": "设置 → 关于手机 → 软件版本信息 → 软件版本号"
+        },
+        {
+          "id": "vv-usb",
+          "title": "打开 USB 调试",
+          "detail": "设置 → 系统管理 → 开发者选项 → 打开「USB 调试」，弹窗点「确定」。",
+          "path": "设置 → 系统管理 → 开发者选项 → USB 调试",
+          "adbOpen": "am start -a android.settings.APPLICATION_DEVELOPMENT_SETTINGS"
+        },
+        {
+          "id": "vv-allow",
+          "title": "连接电脑并允许调试",
+          "detail": "用数据线连上电脑。手机弹出「允许 USB 调试吗？」时，勾选「始终允许使用这台计算机进行调试」，再点「允许」。"
+        }
+      ],
+      "hardening": [
+        {
+          "id": "vv-ads",
+          "title": "关闭个性化广告推荐",
+          "detail": "关掉以后系统应用里的广告不再按兴趣推送。",
+          "path": "设置 → 隐私 → 广告与隐私 → 关闭「个性化广告推荐」",
+          "adbOpen": "am start -a android.settings.PRIVACY_SETTINGS"
+        },
+        {
+          "id": "vv-store",
+          "title": "关闭应用商店的推荐",
+          "detail": "应用商店会推荐安装应用、提醒更新。",
+          "path": "应用商店 → 管理 → 设置 → 关闭「消息推送」「应用更新提醒」"
+        },
+        {
+          "id": "vv-simple",
+          "title": "打开简易模式",
+          "detail": "图标和字体更大，桌面只保留常用应用。",
+          "path": "设置 → 快捷与辅助 → 简易模式"
+        }
+      ]
+    },
+    "samsung": {
+      "label": "三星（One UI）",
+      "drivers": "Windows 一般自带驱动。",
+      "connect": [
+        {
+          "id": "ss-dev",
+          "title": "打开开发者选项",
+          "detail": "设置 → 关于手机 → 软件信息 → 连续点击「编译编号」7 次。",
+          "path": "设置 → 关于手机 → 软件信息 → 编译编号"
+        },
+        {
+          "id": "ss-usb",
+          "title": "打开 USB 调试",
+          "detail": "返回设置 → 开发者选项 → 打开「USB 调试」。",
+          "path": "设置 → 开发者选项 → USB 调试",
+          "adbOpen": "am start -a android.settings.APPLICATION_DEVELOPMENT_SETTINGS"
+        },
+        {
+          "id": "ss-allow",
+          "title": "连接电脑并允许调试",
+          "detail": "用数据线连上电脑。手机弹出「允许 USB 调试吗？」时，勾选「始终允许使用这台计算机进行调试」，再点「允许」。"
+        }
+      ],
+      "hardening": [
+        {
+          "id": "ss-ads",
+          "title": "关闭个性化广告",
+          "detail": "关掉以后系统应用里的广告不再按兴趣推送。",
+          "path": "设置 → 隐私 → 广告 → 关闭「个性化广告」"
+        },
+        {
+          "id": "ss-store",
+          "title": "关闭 Galaxy Store 的推荐",
+          "detail": "应用商店会推荐安装应用、提醒更新。",
+          "path": "Galaxy Store → 菜单 → 设置 → 关闭「通知」「自动更新应用」"
+        },
+        {
+          "id": "ss-simple",
+          "title": "打开简易模式",
+          "detail": "图标和字体更大，桌面只保留常用应用。不同机型菜单位置略有差别。",
+          "path": "设置 → 辅助功能 → 简易模式（部分机型在「显示」里）"
+        }
+      ]
+    },
+    "meizu": {
+      "label": "魅族（Flyme）",
+      "drivers": "Windows 一般自带驱动。",
+      "connect": [
+        {
+          "id": "mz-dev",
+          "title": "打开开发者选项",
+          "detail": "设置 → 关于手机 → 连续点击「版本号」7 次。",
+          "path": "设置 → 关于手机 → 版本号"
+        },
+        {
+          "id": "mz-usb",
+          "title": "打开 USB 调试",
+          "detail": "设置 → 辅助功能 → 开发者选项 → 打开「USB 调试」。",
+          "path": "设置 → 辅助功能 → 开发者选项 → USB 调试",
+          "adbOpen": "am start -a android.settings.APPLICATION_DEVELOPMENT_SETTINGS"
+        },
+        {
+          "id": "mz-allow",
+          "title": "连接电脑并允许调试",
+          "detail": "用数据线连上电脑。手机弹出「允许 USB 调试吗？」时，勾选「始终允许使用这台计算机进行调试」，再点「允许」。"
+        }
+      ],
+      "hardening": [
+        {
+          "id": "mz-store",
+          "title": "关闭应用商店的推荐和推送",
+          "detail": "应用商店里的广告组件较多，关掉推荐和推送。",
+          "path": "应用商店 → 我的 → 设置 → 关闭「消息推送」「应用更新提醒」"
+        },
+        {
+          "id": "mz-simple",
+          "title": "打开简易模式（长辈模式）",
+          "detail": "图标和字体更大，桌面只保留常用应用。",
+          "path": "设置 → 显示与亮度 → 简易模式（部分机型为「长辈模式」）"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,135 @@
+// 擦机 · 长辈防打扰订阅（GKD 订阅规范 v5，JSON5）
+//
+// 只做三类事情：
+//   1. 关闭「开启通知」诱导弹窗
+//   2. 关闭评分 / 更新弹窗
+//   3. 广告落地页自动返回
+//
+// 明确不做：开屏广告跳过。原因见 docs/gkd.md —— 开屏跳过依赖对第三方
+// 广告控件的持续对抗，规则失效时反而更容易误点；社区已有成熟订阅承担
+// 这类工作，我们只提供链接，不再分发他人订阅（AGENTS.md 红线第 7 条）。
+//
+// 规则保守优先：只匹配明确的「暂不 / 以后再说 / 取消」类按钮文本，
+// 不使用任何与「跳过」「关闭广告」相关的匹配，避免误点。
+{
+  // id 是 GKD 订阅的必填字段（缺了会报「Required field is missing」），
+  // 取一个不会和社区订阅撞号的正整数（主订阅用 0、官方模板用 233）。
+  id: 2026,
+  name: '擦机 · 长辈防打扰',
+  // GKD 解析器只认 id/name/version 等字段，description/homepage 是给我们
+  // 自己看的人读字段，解析时被忽略。
+  description: '给爸妈用的公益订阅：关闭更新 / 评分 / 开通知诱导弹窗，广告落地页自动返回。不做开屏跳过。',
+  version: 2,
+  author: 'CleanYourPhone 贡献者',
+  homepage: 'https://github.com/Kaiji-Z/CleanYourPhone',
+  categories: [
+    { key: 0, name: '关闭打扰弹窗', enable: true, order: 0 },
+    { key: 1, name: '广告落地页返回', enable: true, order: 1 },
+  ],
+  globalGroups: [
+    {
+      key: -1,
+      name: '[擦机] 关闭通知权限诱导弹窗',
+      desc: '应用弹「开启通知才能接收消息」时，自动点「暂不 / 以后再说 / 取消」。只对第三方应用生效。',
+      enable: true,
+      order: 0,
+      matchAnyApp: true,
+      matchSystemApp: false,
+      focus: false,
+      activity: { any: true },
+      rules: [
+        {
+          matches:
+            '[text*="开启通知" or text*="打开通知" or text*="接收推送"] [text="暂不" or text="以后再说" or text="暂不开启" or text="取消" or text="不开启" or text="残忍拒绝"]',
+          action: 'click',
+        },
+      ],
+    },
+    {
+      key: -2,
+      name: '[擦机] 关闭评分与更新弹窗',
+      desc: '应用内弹出「给个好评」「发现新版本」时，自动点「暂不 / 以后再说 / 忽略」。',
+      enable: true,
+      order: 1,
+      matchAnyApp: true,
+      matchSystemApp: false,
+      focus: false,
+      activity: { any: true },
+      rules: [
+        {
+          matches:
+            '[text*="去评分" or text*="给个好评" or text*="五星好评"] [text="暂不" or text="以后再说" or text="下次再说" or text="取消" or text="残忍拒绝" or text="不再提醒"]',
+          action: 'click',
+        },
+        {
+          matches:
+            '[text*="发现新版本" or text*="版本更新" or text*="立即更新"] [text="暂不更新" or text="下次再说" or text="以后再说" or text="取消" or text="忽略" or text="忽略本次"]',
+          action: 'click',
+        },
+      ],
+    },
+    {
+      key: -3,
+      name: '[擦机] 广告落地页自动返回',
+      desc: '应用内跳转到陌生营销页（浏览器 / 应用商店落地页）时，自动按返回键回到原应用。仅在可识别的推广页生效。',
+      enable: false,
+      order: 2,
+      matchAnyApp: false,
+      matchSystemApp: false,
+      focus: false,
+      activity: { any: true },
+      apps: [
+        { id: 'com.android.browser', enable: true },
+        { id: 'com.heytap.browser', enable: true },
+        { id: 'com.vivo.browser', enable: true },
+        { id: 'com.mi.globalbrowser', enable: true },
+        { id: 'com.huawei.browser', enable: true },
+        { id: 'com.sec.android.app.sbrowser', enable: true },
+      ],
+      rules: [
+        {
+          name: '营销落地页关键词返回',
+          matches:
+            '[text*="限时福利" or text*="点击领取" or text*="爆款推荐" or text*="领红包"]',
+          action: 'back',
+        },
+      ],
+    },
+  ],
+  apps: [
+    {
+      id: 'com.tencent.android.qqdownloader',
+      name: '应用宝',
+      groups: [
+        {
+          key: 0,
+          name: '关闭「开启通知」诱导',
+          enable: true,
+          rules: [
+            {
+              matches: '[text="以后再说"]',
+              activity: { any: true },
+            },
+          ],
+        },
+      ],
+    },
+    {
+      id: 'com.wandoujia.phoenix2',
+      name: '豌豆荚',
+      groups: [
+        {
+          key: 0,
+          name: '关闭「开启通知」诱导',
+          enable: true,
+          rules: [
+            {
+              matches: '[text="暂不"]',
+              activity: { any: true },
+            },
+          ],
+        },
+      ],
+    },
+  ],
+}

@@ -1,0 +1,42 @@
+name: 申诉 / 纠错（流氓应用库或通报数据）
+description: 你认为某条「被通报应用」的数据有误，或你的应用被错误列入
+labels: ["data-correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        擦机的流氓应用库只记录官方公开通报的事实（应用名、通报日期、批次、原文链接），
+        不做任何「病毒 / 木马」定性。如果你是开发者，认为你的应用被错误关联到某条通报，
+        或通报数据与官方原文不符，请在这里告诉我们，核实后我们会立即更正或移除。
+
+  - type: input
+    id: package
+    attributes:
+      label: 应用包名 / 应用名
+      description: 出现在擦机体检结果里的名字
+    validations:
+      required: true
+
+  - type: textarea
+    id: finding
+    attributes:
+      label: 体检结果里显示的原文
+      description: 复制界面上那条「曾被通报」的文字与证据链接
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: 申诉理由 / 更正依据
+      description: 为什么这条数据有误？请给出可核实的依据（官方原文、你的应用备案信息等）
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: 确认
+      options:
+        - label: 我理解本项目的措辞基于官方公开通报，核实后会公开记录更正
+          required: true

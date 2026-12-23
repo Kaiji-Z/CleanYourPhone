@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!--
+    擦机 · 应用图标（矢量源文件）
+    意象：一块擦拭布正沿着手机屏幕斜向上擦——布后面留下一道干净的亮痕，
+    没擦到的地方还蒙着灰。一个动作讲完整个产品。
+    刻意不用扫帚 / 盾牌 / 火箭：那是「清理大师」家族的视觉方言。
+    由 resources/icons/build_app_icon.py 光栅化成 icon.ico 与 logo PNG；
+    改这个文件后重跑脚本即可，不要手改生成物。
+  -->
+  <defs>
+    <!-- 屏幕：所有屏幕内的内容都裁在这里面 -->
+    <clipPath id="screen">
+      <rect x="152" y="110" width="208" height="296" rx="30"/>
+    </clipPath>
+  </defs>
+
+  <!-- 圆底：深蓝，在白/黑任务栏上都稳 -->
+  <circle cx="256" cy="256" r="240" fill="#1D4ED8"/>
+  <circle cx="256" cy="256" r="234" fill="none" stroke="#3B82F6" stroke-width="12"/>
+
+  <!-- 手机机身 -->
+  <rect x="130" y="86" width="252" height="344" rx="52" fill="#FFFFFF"/>
+
+  <!-- 屏幕：先整面铺「还没擦」的灰 -->
+  <rect x="152" y="110" width="208" height="296" rx="30" fill="#94A3B8"/>
+
+  <g clip-path="url(#screen)">
+    <!-- 擦过的区域：以布的位置为顶点、向右上展开的一片扇形，露出干净的天空蓝 -->
+    <path d="M120 420 L400 60 L440 420 Z" fill="#60A5FA"/>
+    <!-- 擦痕边缘的一条亮带：布刚划过去的那一下 -->
+    <path d="M104 410 L388 52 L414 74 L130 432 Z" fill="#FFFFFF" opacity="0.85"/>
+    <!-- 干净之后的一点反光，右上方淡淡一道 -->
+    <path d="M300 110 L420 110 L250 330 Z" fill="#FFFFFF" opacity="0.22"/>
+  </g>
+
+  <!-- 星光：擦干净了 -->
+  <path d="M338 150 L348 176 L374 186 L348 196 L338 222 L328 196 L302 186 L328 176 Z" fill="#FFFFFF"/>
+
+  <!-- 擦拭布：折成两叠的方巾，压在屏幕左下角，斜向右上推 -->
+  <g transform="rotate(-36 196 364)">
+    <rect x="118" y="330" width="156" height="76" rx="20" fill="#FDE68A"/>
+    <rect x="118" y="330" width="156" height="34" rx="17" fill="#FEF3C7"/>
+    <rect x="130" y="346" width="132" height="8" rx="4" fill="#FCD34D" opacity="0.9"/>
+  </g>
+
+  <!-- 听筒 -->
+  <rect x="224" y="92" width="64" height="10" rx="5" fill="#1E3A8A"/>
+</svg>

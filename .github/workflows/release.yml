@@ -1,0 +1,139 @@
+name: Release
+
+# 发版时构建四个平台的安装包并贴到 Release 页。两种触发方式都支持：
+#   1. 推一个 vX.Y.Z 标签 → 构建完才创建 Release（文件齐了才发布，应用内更新不会扑空）
+#   2. 在 GitHub 上直接发布 Release → 构建完把文件贴到那个 Release 上，不动已写好的说明
+# 手动触发（workflow_dispatch）只构建、上传成 workflow artifact，不碰任何 Release。
+#
+# 文件名不能随便改：程序的「自我更新」按固定名字找新版本（crates/cyp-core/src/update.rs）。
+# 发版的步骤见 RELEASE.md。
+on:
+  push:
+    tags:
+      - 'v[0-9]+.[0-9]+.[0-9]+'
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  preflight:
+    name: Check tag
+    if: github.event_name != 'workflow_dispatch'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Tag must match Cargo.toml and point at this project
+        shell: bash
+        env:
+          TAG: ${{ github.event.release.tag_name || github.ref_name }}
+        run: |
+          version="$(sed -nE 's/^version = "(.+)"$/\1/p' Cargo.toml | head -n 1)"
+          if [ "v$version" != "$TAG" ]; then
+            echo "::error::标签 $TAG 和 Cargo.toml 里的版本 $version 对不上"
+            exit 1
+          fi
+          # 程序里内嵌的版本号就是 Cargo.toml 里这个；对不上的话应用内更新会永远提示「有新版本」
+          if ! git cat-file -e "$TAG:data/rogue_apps.json" 2>/dev/null; then
+            echo "::error::$TAG 指向的不是擦机的提交（上游 UAD-ng 的标签不要推到这个仓库）"
+            exit 1
+          fi
+
+  build:
+    name: Build ${{ matrix.label }}
+    needs: preflight
+    if: always() && needs.preflight.result != 'failure'
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - label: windows-x86_64
+            os: windows-2022
+            target: x86_64-pc-windows-msvc
+          - label: macos-arm64
+            os: macos-15
+            target: aarch64-apple-darwin
+          - label: macos-x86_64
+            os: macos-15-intel
+            target: x86_64-apple-darwin
+          - label: linux-x86_64
+            os: ubuntu-22.04
+            target: x86_64-unknown-linux-gnu
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: release-${{ matrix.target }}
+      - name: Build
+        run: cargo build --release --locked -p cyp-gui -p cyp-cli --target ${{ matrix.target }}
+      - name: Package
+        shell: bash
+        env:
+          TARGET: ${{ matrix.target }}
+        run: bash .github/scripts/package.sh
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dist-${{ matrix.label }}
+          path: dist/
+          if-no-files-found: error
+
+  publish:
+    name: Attach to release
+    needs: build
+    if: github.event_name != 'workflow_dispatch' && needs.build.result == 'success'
+    runs-on: ubuntu-22.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # 发布说明要用到完整的提交历史和标签
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/download-artifact@v8
+        with:
+          path: dist
+          merge-multiple: true
+      - name: SHA256SUMS
+        run: |
+          cd dist
+          sha256sum * > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+      - name: Release notes
+        if: github.event_name == 'push'
+        env:
+          TAG: ${{ github.ref_name }}
+        run: bash .github/scripts/release-notes.sh "$TAG" > notes.md
+      - name: Upload
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name || github.ref_name }}
+        run: |
+          if gh release view "$TAG" --json tagName >/dev/null 2>&1; then
+            # Release 已经在了（先在网页上发布的）：只贴文件，不动人家写好的说明
+            gh release upload "$TAG" dist/* --clobber
+          else
+            # 推标签触发的：Release 由这里创建，文件随创建一起上传，所以发布出去时文件一定是齐的
+            gh release create "$TAG" dist/* --verify-tag --title "$TAG" --notes-file notes.md --latest
+          fi

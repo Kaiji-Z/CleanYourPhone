@@ -1,0 +1,16 @@
+# 在 GitHub 网页上点「Generate release notes」时用的分类。
+# 工作流自己的发布说明（.github/scripts/release-notes.sh）不读这个文件。
+changelog:
+  categories:
+    - title: 新增
+      labels:
+        - enhancement
+    - title: 修复
+      labels:
+        - bug
+    - title: 文档
+      labels:
+        - documentation
+    - title: 其他
+      labels:
+        - "*"
