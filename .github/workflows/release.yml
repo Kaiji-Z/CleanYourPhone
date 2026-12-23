@@ -47,7 +47,7 @@ jobs:
           fi
           # 程序里内嵌的版本号就是 Cargo.toml 里这个；对不上的话应用内更新会永远提示「有新版本」
           if ! git cat-file -e "$TAG:data/rogue_apps.json" 2>/dev/null; then
-            echo "::error::$TAG 指向的不是擦机的提交（上游 UAD-ng 的标签不要推到这个仓库）"
+            echo "::error::$TAG 指向的不是擦机的提交（标签要打在 main 历史的提交上）"
             exit 1
           fi
 
