@@ -64,8 +64,11 @@ jobs:
           - label: windows-x86_64
             os: windows-2022
             target: x86_64-pc-windows-msvc
+          # Apple 芯片版在 Intel runner 上交叉编译，和 Intel 版只差一个 --target。arm64 托管 runner
+          # 容量紧张，排不上会被平台在 15 分钟后取消（v1.0.0 那次连续 6 次）。
+          # 产物架构由下面的 Check binary architecture 一步按文件本身核对。
           - label: macos-arm64
-            os: macos-15
+            os: macos-15-intel
             target: aarch64-apple-darwin
           - label: macos-x86_64
             os: macos-15-intel
@@ -85,6 +88,24 @@ jobs:
           key: release-${{ matrix.target }}
       - name: Build
         run: cargo build --release --locked -p cyp-gui -p cyp-cli --target ${{ matrix.target }}
+      # Apple 芯片版是在 Intel 机器上交叉编译的，CI 里运行不了它；至少确认交出去的架构是对的
+      - name: Check binary architecture
+        if: runner.os == 'macOS'
+        shell: bash
+        run: |
+          case "${{ matrix.target }}" in
+            aarch64-apple-darwin) want=arm64 ;;
+            x86_64-apple-darwin) want=x86_64 ;;
+            *) echo "不认识的目标 ${{ matrix.target }}" >&2; exit 1 ;;
+          esac
+          for bin in CleanYourPhone cyp; do
+            got="$(lipo -archs "target/${{ matrix.target }}/release/$bin")"
+            if [ "$got" != "$want" ]; then
+              echo "::error::$bin 的架构是 $got，应该是 $want"
+              exit 1
+            fi
+          done
+          echo "两个程序都是 $want"
       - name: Package
         shell: bash
         env:
